@@ -21,7 +21,7 @@ Since the "single board computers" were looking more attractive than a micro con
 ## Final Decision
 The Raspberry Pi, The cost was low, the schematic was available, great support base, pretty good specs, familiar operating system, all signs pointed to "YES". I still had one problem, the Raspberry Pi is kinda big, too big for a handheld device. After another afternoon of research I decided the [Raspberry Pi Zero](https://www.raspberrypi.org/products/raspberry-pi-zero/) was the best candidate. With its small form factor I decided it would be best to use it as a _module_ rather than cloning the design onto a custom PCB. This not only saves me time and headaches, but cost and mistakes down the road, its a very plug and play solution, one I'm glad I found.
 
-### Thought and Concerns
+### Thoughts and Concerns
 * Designing user hardware for the Pi, I can mange this
 * Power management for the pi, at a loss for the moment
 * Software?... yeah.. software...
