@@ -51,7 +51,7 @@ At this point, I didn't really have any, as small as possible? I knew before I e
 The PI Zero W has a limited clock speed and available ram, **I can't change this**. What I can do is use them well. The operating system that ran the lightest was [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/), its a minimal operating system for the PI. That's really all thought thought I gave to the subject of performance, well sort of.
 
 ### Cost
-I had a "unlimited" budget for this build, but I tried really hard to keep costs down.
+I had an "unlimited" budget for this build, but I tried really hard to keep costs down.
 
 # On Break
 ill finish this latter
