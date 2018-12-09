@@ -10,7 +10,7 @@ After kicking around things in my head for a few days I hopped on google again. 
 Well I guess Ill base the hardware on an arduino compatible chip and call it a day, **WRONG!** This is an avenue I pursued for a good week. What I ended up with was the following. The [Adafruit Feather M4](https://www.adafruit.com/product/3857), this rocks a **ATSAMD51 Cortex M4**, with a clock speed of 120Mhz, 512 KB flash, and 192 KB RAM. This was exactly the thing to run Micro-Max. Guess what, it did. but not the version mentioned above. I ported the original Mico-Max source to the M4 and included the hash tables, and it ran!, in fact it ran well. So then what happened? The bloated user interface code happened. After tinkering more, I pinned the M4 running Micro-Max against [Chess.com](https://www.chess.com/), I was disappointed, with the game play. The pore M4 just didn't have the "stuff". Porting StockFish to the Arduino seemed like a waste, and impossible. So I did the only thing I could, I gave up, this was no longer feasible.
 
 ### Un-Gives Up
-After my week or two giving up, I explored more hardware options. I was looking for the fastest most best-est development platform I could.
+After my week or two of giving up, I explored more hardware options. I was looking for the fastest most best-est development platform I could.
 * [Nucleo](https://www.st.com/en/evaluation-tools/stm32-mcu-nucleo.html?querycriteria=productId=LN1847)
 * [Raspberry Pi](https://www.raspberrypi.org/)
 * [Maple](https://www.leaflabs.com/maple/)
