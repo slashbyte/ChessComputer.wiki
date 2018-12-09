@@ -48,7 +48,7 @@ This may not be the best way to develop software for the PI, but I had no proble
 At this point, I didn't really have any, as small as possible? I knew before I even started that I want to use 14-segment displays. I grapple with this latter.
 
 ### Performance
-The PI Zero W has a limited clock speed and available ram, **I can't change this**. What I can do is use them well. The operating system that ran the lightest was [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/), its a minimal operating system for the PI. That's really all thought thought I gave to the subject of performance, well sort of.
+The PI Zero W has a limited clock speed and available ram, **I can't change this**. What I can do is use them well. The operating system that ran the lightest was [Raspbian Stretch Lite](https://www.raspberrypi.org/downloads/raspbian/), its a minimal operating system for the PI. That's really all the thought I gave to the subject of performance, well sort of.
 
 ### Cost
 I had an "unlimited" budget for this build, but I tried really hard to keep costs down.
