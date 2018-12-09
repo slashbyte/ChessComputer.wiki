@@ -53,5 +53,11 @@ The PI Zero W has a limited clock speed and available ram, **I can't change this
 ### Cost
 I had an "unlimited" budget for this build, but I tried really hard to keep costs down.
 
-# On Break
-ill finish this latter
+### Part Suppliers
+I like [Digikey](https://www.digikey.com/), I get everything from Digikey, there are other part suppliers out there, but I like this one. The website is set up nice, they offer 3D models and datasheets. When I designed Chess Challenger 2018 I tried to source all the parts from Digikey. One supplier makes everything easy and shipping cheap. I ended up ordering some things from [Adafruit](https://www.adafruit.com/), that was they only place they could be found, its worth noting that Digikey stocks many items from Adafruit, one supplier to rule them all.
+
+### Fabrication
+I knew I wanted a board, I knew I needed a case, The hunt was on.... [JLC](https://jlcpcb.com/) ships direct from china, they are now my preferred board fabricators, why? Because they are super cheap for small batch runs. [oshpark](https://oshpark.com/) also dose a really great job, but they are a tad bit more expensive. Now case fabrication, I like the services offered by [Ponoko](https://www.ponoko.com/), they do good work, at a fair price. The turn around time is quick too. They offer laser cutting for a wide range of materials and 3D printing. I based all later design decisions on the fabricators production abilities.
+
+### Comfort Zone
+To keep the project on tack I tried to stay within my "comfort zone", why? isn't learning fun? yes, but not when you need to keep ordering new boards from china because you mucked something up. So in an effort to reduce cost, I played it safe. No, ball grid arrays, no brand new IOT thing. I stuck with packages I knew I could successfully solder, development board I knew I could successfully program. I picked materials I knew would hold up, suppliers that I knew could deliver. All of this made for a pretty painless build, and I'm quite please with the results.
