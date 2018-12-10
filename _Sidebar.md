@@ -6,3 +6,5 @@
 [Hardware Design](https://github.com/slashbyte/ChessComputer/wiki/Actual-Hardware-Design)
 
 [Case Design](https://github.com/slashbyte/ChessComputer/wiki/Case-Design)
+
+[Software Overview](https://github.com/slashbyte/ChessComputer/wiki/Software-Overview)
