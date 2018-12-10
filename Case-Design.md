@@ -9,6 +9,14 @@ This part actually took longer than I wanted. I spent days trying to find the pe
 ## Graphic Overlay
 This is the metallic bit that covers the case, its a 0.5mm adhesive backed metal. It has been laser engraved with the button declarations. It looks marvelous! That's one decision I'm very glad I made. I had originally thought about getting something printed, like a vinyl decal, but I'm glad I didn't.
 
+### Hindsight
+I really should have designed the overlay last, I would have labeled the buttons different.
 
-# on break
-## more to come
+## Case Bottom
+Now that I had a top, I needed a bottom. Again I really wanted to 3D print a shell that everything would fit into. However, since I was already laser cutting a top plate, I went ahead and designed a bottom plate. In the end it all turned out looking pretty good. I still would like to have side pieces to keep dust and gnomes out, damn gnomes. Perhaps ill gnome proof a later version.
+
+## Assembly
+I had initially tried to find really long screws that would pass through all of the layers from the top to bottom. Then I had planed on attaching a bolt on the back, holding everything tight. Unfortunately I couldn't find the right screws with the right length. So I settled on the assembly scheme outlined in the project files. This assembly method worked really well, using the hex standoffs was the right move. The addition of the laser cut PI support spacer, adds some rigidity to the case as a whole.
+
+## 3D Rendering
+As you have probably noticed, I rendered the entire populated board. this was a crucial part in designing the case. It really gave me frame of reference and streamline the entire design process. Worth 100% of the effort involved in creating and sourcing the 3D Models for sketch-up.
