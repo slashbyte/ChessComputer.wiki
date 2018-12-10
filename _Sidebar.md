@@ -1,4 +1,4 @@
-[Intro](https://github.com/slashbyte/ChessComputer/wiki)
+[Intro](https://github.com/slashbyte/ChessComputer/wiki/Intro)
 + [Early Design Phase](https://github.com/slashbyte/ChessComputer/wiki/Early-Design-Phase)
 + [Early Hardware Design](https://github.com/slashbyte/ChessComputer/wiki/Early-Hardware-Design)
 
