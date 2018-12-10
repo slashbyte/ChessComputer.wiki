@@ -54,4 +54,4 @@ Much like Adafruit's board, I included the ability to change the i2c address of 
 ### Errors
 The silkscreen for the power switch is labeled wrong, "On" is "Off", respectively. 
 
-Your poke fun at me for that one, I earned it!
+Your aloud to poke fun at me for that one, I earned it!
