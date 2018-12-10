@@ -29,7 +29,7 @@ So there we have it, a chip to do both key scanning and display management, over
 Now I had a heck of a time with this. Adafruit to the rescue again, they sell a [dev board](https://www.adafruit.com/product/390) featuring the [MCP73871](https://www.microchip.com/wwwproducts/en/en536670). With a few minor adjustments the MCP73871 fits the bill for Chess Challenger. _500mA_ charge current over USB and _10mA_ charge termination, perfect! I clocked the PI pulling a max of 300mA, so this will work for our application, plus it features **load sharing**, so I can run the PI and charge the battery, seamless. 
 
 ### The Boost Circuit
-For This I used Digikey's awesome search filters and I found a chip with the specs I needed, MCP1642B. Then like any good engineer I "flattered" the application notes (_you know you do it too_). This has a switched current output of up-to 800mA, not bad.
+For This I used Digikey's awesome search filters and I found a chip with the specs I needed, [MCP1642B](https://www.microchip.com/wwwproducts/en/MCP1642). Then like any good engineer I "flattered" the application notes (_you know you do it too_). This has a switched current output of up-to 800mA, 98% efficient, not bad.
 
 ### Power Switch
 So, as I stated earlier, the PI is going to be running in read only mode for the rest of its life. So the introduction of the power switch to the boost converters enable pin, _I feel_, is perfectly fine.
