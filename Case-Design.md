@@ -8,3 +8,7 @@ This part actually took longer than I wanted. I spent days trying to find the pe
 
 ## Graphic Overlay
 This is the metallic bit that covers the case, its a 0.5mm adhesive backed metal. It has been laser engraved with the button declarations. It looks marvelous! That's one decision I'm very glad I made. I had originally thought about getting something printed, like a vinyl decal, but I'm glad I didn't.
+
+
+# on break
+## more to come
