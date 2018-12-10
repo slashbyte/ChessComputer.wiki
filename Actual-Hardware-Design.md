@@ -1,7 +1,9 @@
 # Hardware Design
 Ok, I have an idea, but... whats it suppose to look like.
 ## Inspiration
-**If "imitation is the sincerest form of flattery", then I'm totally fine.** What dose a chess computer look like? well it could look like anything! that's the problem! so I searched the web and found an old (out of copyright) chess computer from yesteryear. The _super sexy_ [Fidelity Chess Challenger 7 Electronic Chess Computer](http://www.spacious-mind.com/html/chess_challenger_7.html), Fidelity did an amazing job with the aesthetics, its warm, yet industrial, like a _hipsters loft_.
+**If "imitation is the sincerest form of flattery", then I'm totally fine.** --Slash/Byte
+
+What dose a chess computer look like? well it could look like anything! that's the problem! so I searched the web and found an old (out of copyright) chess computer from yesteryear. The _super sexy_ [Fidelity Chess Challenger 7 Electronic Chess Computer](http://www.spacious-mind.com/html/chess_challenger_7.html), Fidelity did an amazing job with the aesthetics, its warm, yet industrial, like a _hipsters loft_.
 
 ![](http://spacious-mind.com/assets/images/fidelity_cc7_pic.gif)
 
