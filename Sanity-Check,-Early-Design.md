@@ -1,5 +1,5 @@
 # Reevaluation
-So I have this development board, I have potential Chess engines, now what?
+So I have this development board, I have a potential Chess engine, now what?
 
 ## More Research
 Before I go any further, I need to check a few things.
