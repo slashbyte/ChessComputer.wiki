@@ -1,5 +1,5 @@
 # The Case
-Its the part that everybody sees, it "got" to be nice. My first instinct was to 3D print a case with buttons, bell,  whistles, glitter and unicorns. Then I really started to think more about the unicorns, and come to the conclusion that it was just a fad, and that's how I saved Christmas.
+Its the part that everybody sees, it "got" to be nice. My first instinct was to 3D print a case with buttons, bell,  whistles, glitter and unicorns. Then I really started to think more about the unicorns, and came to the conclusion that it was just a fad, and that's how I saved Christmas.
 
 Its the part that everybody sees, so it has to be appealing, good thing I have "inspiration". I had originally wanted to use a membrane keypad and cut a relief for the display, effectively shrinking the total height. After some material browsing, I found that [ponoko](https://www.ponoko.com/) offered a semi-transparent, 3mm acrylic, in both dark gray and and dark red. It would be perfect to "defuse" the LED's in the display. I ordered some samples (yeah, I payed for samples..) and was very pleased with the way the light came through. so that's the direction I took, by sandwiching 3mm acrylic over top of the display, I defuse the display, and give myself way to much space for the buttons. So I switched to surface mount tactile switches, they hold up better anyway.
 
