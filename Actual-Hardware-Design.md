@@ -54,6 +54,9 @@ This was added for convenience and is not electrically necessary. The aim was to
 Much like Adafruit's board, I included the ability to change the i2c address of the HT16K33 if needed. This is done by populating the corresponding resistors, R2,R3,R4, and the diode D3, to set the desired address. The default is _0x70_.
 
 ### Errors
-The silkscreen for the power switch is labeled wrong, "On" is "Off", respectively. 
+The battery indicator lights are brighter than Edison, I need to change the resistor values. I was literally blinded by science.
+
+The silkscreen for the power switch is labeled wrong, "On" is "Off", respectively.
 
 (Your aloud to poke fun at me for that one, I earned it)
+
