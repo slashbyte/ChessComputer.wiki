@@ -43,7 +43,7 @@ I feel obligated to mention that the HT16K33 is designed to be run at 5v, I have
 The layout of the power management circuit I'm particularly proud off, the traces are large to accommodate the high current and lower the overall resistance to ensure the best possible results. That being said, the main power trace could have been a little wider.
 
 ## Logic Signals
-I have noticed a little bit of cross talk on the LED traces, in the future ill make an effort to isolate then more to increase performance.
+I have noticed a little bit of cross talk on the LED traces, in the future ill make an effort to isolate them more to increase performance.
 
 ## Read/Write Switch
 This was added for convenience and is not electrically necessary. The aim was to add a switch so I can kick the PI into write mode for testing and updates after changing the filesystem.
