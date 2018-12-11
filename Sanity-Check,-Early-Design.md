@@ -63,7 +63,7 @@ I knew I wanted a board, I knew I needed a case, The hunt was on.... [JLC](https
 To keep the project on tack I tried to stay within my "comfort zone". Why? Isn't learning fun? Yes, but not when you need to keep ordering new boards from china because you mucked something up. So in an effort to reduce cost, I played it safe. No ball grid arrays, no brand new IOT thing. I stuck with packages I knew I could successfully solder, development boards I knew I could successfully program. I picked materials I knew would hold up, suppliers that I knew could deliver. All of this made for a pretty painless build, and I'm quite pleased with the results.
 
 # Self V.S. Self
-* Hey, the HT16K33 has a python library for the Pi.
+* Hey, the [HT16K33](https://github.com/adafruit/micropython-adafruit-ht16k33) has a python library for the Pi.
   * To bad you don't know python...
 
 * Hey! [PyChess](https://pypi.org/project/PyChess/), This solves all my problems.
