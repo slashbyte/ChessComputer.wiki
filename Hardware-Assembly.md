@@ -25,7 +25,7 @@ So this was my favorite part, being like 99% done. All of the laser cut parts sh
 
 ### Helpful Hints
 * Don't eat the top hat buttons, I know you really want to, but don't, even if there are extras.
-* Assemble the unit from the bottom up. I attached tape to the bottom the keep the screws in while I was assembling things.
+* Assemble the unit from the bottom up. I attached tape to the bottom to keep the screws in while I was assembling things.
 * Don't forget to remove all of the protective tape from the acrylic.
 * Tape the battery to the PCB with _REALLY_ thin tape, or don't, that's how tight the tolerance is, friction fit.
 * Wipe down the top acrylic piece with isopropyl alcohol before you attach the graphic overlay.
