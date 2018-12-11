@@ -19,4 +19,4 @@ Now that I had a top, I needed a bottom. Again I really wanted to 3D print a she
 I had initially tried to find really long screws that would pass through all of the layers from the top to bottom. Then I had planed on attaching a bolt on the back, holding everything tight. Unfortunately I couldn't find the right screws with the right length. So I settled on the assembly scheme outlined in the project files. This assembly method worked really well, using the hex standoffs was the right move. The addition of the laser cut PI support spacer, adds some rigidity to the case as a whole.
 
 ## 3D Rendering
-As you have probably noticed, I rendered the entire populated board. this was a crucial part in designing the case. It really gave me frame of reference and streamline the entire design process. Worth 100% of the effort involved in creating and sourcing the 3D Models for sketch-up.
+As you have probably noticed, I rendered the entire populated board. This was a crucial part in designing the case. It really gave me frame of reference and streamline the entire design process. Worth 100% of the effort involved in creating and sourcing the 3D Models for sketch-up.
