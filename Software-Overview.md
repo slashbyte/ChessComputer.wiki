@@ -14,6 +14,10 @@ The simple and honest answer to that is, I couldn't figure out how UCI worked. I
 ### Basic Structure of the Chess Challenger Program
 The Chess Challenger program is built on-top of the shoulders of giants, [StockFish](https://stockfishchess.org/) and [Polyglot](http://wbec-ridderkerk.nl/html/details1/PolyGlot.html). The ChessCP talks to Polyglot, which in-turn talks to Stockfish. Stockfish then relays the information back to Polyglot which then sends it to the ChessCP. That doesn't sound _simple_ Slash/Byte. Yeah... well this means all I had to do was send and receive _simple_ win-board commands. Polyglot handles the game, Stockfish handles the computation, ChessCP handles the user interaction.
 
+Chess Challenger--(WB)-->>Polyglot--(?)-->>Engine
+
+Chess Challenger<<--(WB)--Polyglot<<--(?)--Engine
+
 ### Perks of Giants
 By orchestrating things as I did, I gained a lighter work load, and more importantly, flexibility. By using a UCI to win-board adapter, conceivably any engine that polyglot is compatible with Chess Challenger is also compatible with.
 
