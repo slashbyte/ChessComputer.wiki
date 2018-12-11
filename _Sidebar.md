@@ -10,3 +10,5 @@
 [Software Overview](https://github.com/slashbyte/ChessComputer/wiki/Software-Overview)
 
 [Hardware Assembly](https://github.com/slashbyte/ChessComputer/wiki/Hardware-Assembly)
+
+[Raspberry Pi Image Setup](https://github.com/slashbyte/ChessComputer/wiki/PI-Image)
