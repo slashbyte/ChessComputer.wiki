@@ -39,6 +39,6 @@ Example: To move white king's pawn two squares forward:
 8. Manually move the computers piece according to the instructions in the display window. (As the computer is considering board positions and choice of available moves, the lights in the display window will flash. This movement indicates that the computer is "thinking").
 
 To erase a move before it is entered into the computer, press the **CL** key (clear).
-
-
-## took a break from typeing
+#
+![](https://github.com/slashbyte/ChessComputer/blob/master/wiki/photo/legned.png)
+## Special Features
