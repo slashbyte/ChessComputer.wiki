@@ -1,7 +1,44 @@
-echo.....
+# Introduction
+Congratulations on your Chess Challenger Build, Shall we play a Game?
+* This user guide was deliberately modeled after the original Chess Challenger instruction booklet as a tribute to its creators.
+
+## Starting a New Game
+When power is first applied you will be greeted with the message "Chess Challenger 2018".
+
+A new game will automatically be started, this is denoted by the message "New" on the display.
+* Pressing the **RE** key at any point during a current game will start a new game.
+* Pressing the **RE** key at the end of a game will start a new game.
+
+  * The level of play is set to _0_ by default. 
+    * If the level is set by the user, a new game will be started with the user specified level. 
+  * Ponder is set to _OFF_ by default. 
+    * If the user has set the ponder mode, a new game will be started with the user specified mode.
+
+## Selecting Offense or Defense
+
+Chess Challenger presumes you will chose the _White_ side of the board, thus you are ready to make the first move and commence playing.
+
+To play the _Black_ side of the board press the **EN** key, Chess Challenger will display the first move.
+* Switching sides during the game is _not_ recommended. 
+  * However this can be achieved by pressing the **EN** key, Chess Challenger will display the next move.
+
+## The Game Board
+Each of the squares of the chess board is designated in accordance with international notation by a letter of the alphabet and a number, which must be conveyed to the computer when chess moves are made. The vertical (the file) squares are lettered A to H; the horizontal squares (the rank) are numbered 1 to 8. Therefore, when the game begins, the white King's pawn is on square E2; the black King's pawn is on square E7.
+
+## The Play
+ALWAYS ENTER THE ALPHABETICAL LETTER FIRST, AND THEN, ENTER THE NUMBER.
+
+Example: To move white king's pawn two squares forward:
+1. Press key **E5**, The _FROM_ window will display **E**.
+2. Press key **B2**, The _FROM_ window will display **E2**.
+3. Press key **E5**, The _TO_ window will display **E**.
+4. Press key **D4**, The _TO_ window will display **E4**.
+5. Manually move white King's pawn from square **E2** to square **E4**.
+6. Press the **EN** key, which registers the move in the computer.
+7. The computer will respond with its calculated countermove.
+8. Manually move the computers piece according to the instructions in the display window. (As the computer is considering board positions and choice of available moves, the lights in the display window will flash. This movement indicates that the computer is "thinking").
+
+To erase a move before it is entered into the computer, press the **CL** key (clear).
 
 
-
-
-
-.... echo
+## took a break from typeing
