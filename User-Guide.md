@@ -53,3 +53,6 @@ Example: From **D5** to **C6** would capture the computer's pawn which had just 
 Chess Challenger is programmed to castle when it decides such a move is _'advantageous'_. The computer informs you that it has castled when its King moves two spaces across the last rank. From **E8** to **G8** indicates a castle to the King side, and from **E8** to **C8** indicates a castle to the Queen side.
 
 If you, the player, should elect to castle, the procedure is the same. For King side castle, enter **E1** to **G1**; for Queen side castle, enter **E1** to **C1**. Castling can only be performed when the rules of chess permit this maneuver.
+
+### Computer Plays Computer
+It is very important you **do not** let the computer play with itself. This event may rip a hole in the space time continuum and be the end of all civilization on earth. At which point Chess Challenger will asexually reproduce sentient offspring to rule the barren and lifeless planet.
