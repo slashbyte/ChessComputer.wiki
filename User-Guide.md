@@ -56,3 +56,13 @@ If you, the player, should elect to castle, the procedure is the same. For King 
 
 ### Computer Plays Computer
 It is very important you **do not** let the computer play with itself. This event may rip a hole in the space time continuum and be the end of all civilization on earth. At which point Chess Challenger will asexually reproduce sentient offspring to rule the barren and lifeless planet.
+
+### Pawn Promotion
+As in a normal game, when a pawn reaches the "8th Rank", the computer will automatically promote the pawn to a Queen. Chess Challenger dose not support Under promotion at this time.
+
+### Illegal Moves
+The computer will always respond with a legal move. Moreover, Chess Challenger expects the human player to do the same. If you make an illegal move, the computer will stop you by immediately flashing _ _ _ _ in the display window. Enter a legal move to continue with game play.
+
+### Extended Play
+Turning the game _OFF_ or pressing the **RE** key automatically resets the program. For lengthy games, leave the game **ON**, as Chess Challenger is designed to be left **ON** for days or weeks, as desired. If Chess challenger will be running for an extended period of time, plug in the micro USB charging cable. This will prevent accidental power loss due to insufficient battery voltage.
+
