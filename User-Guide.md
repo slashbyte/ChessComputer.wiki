@@ -64,5 +64,5 @@ As in a normal game, when a pawn reaches the "8th Rank", the computer will autom
 The computer will always respond with a legal move. Moreover, Chess Challenger expects the human player to do the same. If you make an illegal move, the computer will stop you by immediately flashing _ _ _ _ in the display window. Enter a legal move to continue with game play.
 
 ### Extended Play
-Turning the game _OFF_ or pressing the **RE** key automatically resets the program. For lengthy games, leave the game **ON**, as Chess Challenger is designed to be left **ON** for days or weeks, as desired. If Chess challenger will be running for an extended period of time, plug in the micro USB charging cable. This will prevent accidental power loss due to insufficient battery voltage.
+Turning the game _OFF_ or pressing the **RE** key automatically resets the program. For lengthy games, leave the game _ON_, as Chess Challenger is designed to be left _ON_ for days or weeks, as desired. If Chess challenger will be running for an extended period of time, plug in the micro USB charging cable. This will prevent accidental power loss due to insufficient battery voltage.
 
