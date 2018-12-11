@@ -21,7 +21,7 @@ If your putting this to together, your gonna be dealing with SMD components, the
 ## Assembling the Case
 Holly shit! your serious about finishing this.
 
-So this was my favorite part, being like 99% done. All of the laser cut parts should fit togeather like a glove, I had no problems buttoning everything up. Just make sure you follow the assembly guide pictures and pay close attention to the 3D model. Those **_'extra'_** 12 washers you thought you ordered for no reason, they go on the top and bottom to protect the graphic overlay and the acrylic from the screws.
+So this was my favorite part, being like 99% done. All of the laser cut parts should fit togeather like a glove, I had no problems buttoning everything up. Just make sure you follow the [assembly guide pictures](https://github.com/slashbyte/ChessComputer/tree/master/assembly/guide) and pay close attention to the [3D model](https://github.com/slashbyte/ChessComputer/tree/master/assembly). Those **_'extra'_** 12 washers you thought you ordered for no reason, they go on the top and bottom to protect the graphic overlay and the acrylic from the screws.
 
 ### Helpful Hints
 * Don't eat the top hat buttons, I know you really want to, but don't, even if there are extras.
