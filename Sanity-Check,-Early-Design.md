@@ -61,3 +61,19 @@ I knew I wanted a board, I knew I needed a case, The hunt was on.... [JLC](https
 
 ## Comfort Zone
 To keep the project on tack I tried to stay within my "comfort zone". Why? Isn't learning fun? Yes, but not when you need to keep ordering new boards from china because you mucked something up. So in an effort to reduce cost, I played it safe. No ball grid arrays, no brand new IOT thing. I stuck with packages I knew I could successfully solder, development boards I knew I could successfully program. I picked materials I knew would hold up, suppliers that I knew could deliver. All of this made for a pretty painless build, and I'm quite pleased with the results.
+
+# Self V.S. Self
+* Hey, the HT16K33 has a python library for the Pi.
+  * To bad you don't know python...
+
+* Hey! [PyChess](https://pypi.org/project/PyChess/), This solves all my problems.
+  * Slash/Byte!, you don't know python!
+
+* They [ported Stockfish to python](https://pypi.org/project/stockfish/).... WTF...
+  * *`Slash/Byte turns around and looks at his dusty python book on the shelf behind him`*
+
+* Guess I'm making a library for the HT16K33.
+  * *`Slash/Byte puts his book back`*
+
+* Maybe I should sell kits.
+  * Hey Yeah! Maybe you should win the lottery and marry a model, because all of those things are easy too. 
