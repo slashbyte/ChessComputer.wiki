@@ -25,6 +25,6 @@ By orchestrating things as I did, I gained a lighter work load, and more importa
 Now as Mentioned in a previous page, Polyglot was not a magic bullet. I Did have to make minor changes to the source code. The modified version can be found [here](https://github.com/slashbyte/polyglot). This version is the current version present on the [PI image](https://github.com/slashbyte/ChessComputer-Source/releases) made for Chess Challenger.
 
 ## Stockfish Details
-Stockfish version 10 is present on the [PI image](https://github.com/slashbyte/ChessComputer-Source/releases) make for Chess Challenger. Now Stockfish has a compiler optimization for ARMv7, but the [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/), is featuring the ARMv6.
+Stockfish version 10 is present on the [PI image](https://github.com/slashbyte/ChessComputer-Source/releases) made for Chess Challenger. Now Stockfish has a compiler optimization for ARMv7, but the [Raspberry Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/), is featuring the ARMv6.
 
 Initially I compiled Stockfish for the ARMv7, and it ran on the PI zero. After some reading I recompiled it for a Generic-32 bit processor, this gave me a slight jump in performance. After more reading, I compiled it a third time. This time for Generic-32 bit processor with optimization, I saw another slight jump in performance. This third compilation lives on the raspberry PI image for Chess Challenger.
