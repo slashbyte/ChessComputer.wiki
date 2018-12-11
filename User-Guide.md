@@ -1,6 +1,6 @@
 # Introduction
 Congratulations on your Chess Challenger Build, Shall we play a Game?
-* This user guide was deliberately modeled after the original Chess Challenger instruction booklet as a tribute to its creators.
+* This user guide was deliberately modeled after the original Chess Challenger "7" instruction booklet as a tribute to its creators.
 
 ## Starting a New Game
 When power is first applied you will be greeted with the message "Chess Challenger 2018".
