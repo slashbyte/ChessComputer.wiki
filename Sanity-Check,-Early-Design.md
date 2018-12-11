@@ -35,7 +35,7 @@ How do I program the PI? Answer, on the PI itself. For this I ran into two probl
 WiFi! Yeah, that's right. [The Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) has built in Wifi and Bluetooth, no need for extras. This means two things, I can run the PI [headless](https://learn.adafruit.com/raspberry-pi-zero-creation/overview), and I can program it easily, more on that in a second. The Second less appealing option would be to set the PI up like a computer, complete with keyboard and monitor. There's also a third option, program it over serial. I'm sure there are at least two more ways, but I'm getting tired of typing. I went with WiFi.
 
 ### Workflow
-While testing the PI I learned two things, I love the command line, and I need to find a better IDE. The following is a run through of how I programmed the PI.
+While testing the PI I learned two things, I love the command line, and I need to find a better IDE. The following is a run through of how I programmed the PI:
 * Wrote all the source code in [Windows](https://www.lowes.com/c/Windows-doors), with [notepad++](https://notepad-plus-plus.org/).
 * Transferred the source code to the PI over WiFi with [WINSCP](https://winscp.net/eng/download.php).
 * Compiled the code on the PI from the console.
