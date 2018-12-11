@@ -43,7 +43,7 @@ To erase a move before it is entered into the computer, press the **CL** key (cl
 ![](https://github.com/slashbyte/ChessComputer/blob/master/wiki/photo/legned01.png)
 ## Special Features
 ### En Passant
-The computer will execute the En Passant maneuver when ti deems such a move to be beneficial.
+The computer will execute the En Passant maneuver when it deems such a move to be beneficial.
 
 If you, the player, choose to execute an En Passant maneuver, simply enter the move in accordance with the rules of chess.
 
