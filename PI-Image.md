@@ -1,4 +1,4 @@
-# Chess Challenger Raspberry Pi image
+# Chess Challenger Raspberry Pi Image
 Raspberry PI image setup instructions for Chess Challenger 2018.
 
 ## Setup
