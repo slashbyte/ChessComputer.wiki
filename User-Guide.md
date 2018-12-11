@@ -40,5 +40,5 @@ Example: To move white king's pawn two squares forward:
 
 To erase a move before it is entered into the computer, press the **CL** key (clear).
 #
-![](https://github.com/slashbyte/ChessComputer/blob/master/wiki/photo/legned.png)
+![](https://github.com/slashbyte/ChessComputer/blob/master/wiki/photo/legned01.png)
 ## Special Features
