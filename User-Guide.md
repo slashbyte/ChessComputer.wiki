@@ -67,3 +67,17 @@ The computer will always respond with a legal move. Moreover, Chess Challenger e
 Turning the game _OFF_ or pressing the **RE** key automatically resets the program. For lengthy games, leave the game _ON_, as Chess Challenger is designed to be left _ON_ for days or weeks, as desired. If Chess challenger will be running for an extended period of time, plug in the micro USB charging cable. This will prevent accidental power loss due to insufficient battery voltage.
 
 ### Position Verification 
+Chess Challenger possesses the ability to display the board state in _Forsyth–Edwards Notation_ at any time during the course of the game. By pressing the **PV** key (position verification), 'FEN-' will appear on the display. Pressing the **PV** key again will advance the FEN string by 4 characters. The end of the FEN string is denoted by '-END', to stop the position verification press either **EN** or **CL**, this will allow you to resume normal game play.
+
+### Check and Mate
+Whenever Chess Challenger places your King in check, the **'CHECK'** light will be activated. If Chess challenger should checkmate your king, the display will flash to designate that the computer has been victorious. If the computer's King has been checkmated, the display and **'MATE'** light with flash to signal your victory.
+
+### Draw and Resign
+Chess Challenger has the ability to issue a draw or resign in certain situation, Such as the 50 move rule, insufficient material or stalemate. When a draw is issued a message will scroll across the display indicating the type of draw, please refer to the table below. Pressing 'any' key will stop the display message and allow the computer to resume normal operation.
+
+| Display Message | Explanation |
+--- | ---
+Stalemate | When the only valid move puts the player in check.
+Draw | Generic draw.
+Draw by 50 rule | Draw in compliance with the 'Fifty-Move Rule'.
+Resign | Chess Challenger resigns.
