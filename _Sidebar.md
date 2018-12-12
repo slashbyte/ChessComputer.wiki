@@ -15,4 +15,4 @@
 
 [User Guide](https://github.com/slashbyte/ChessComputer/wiki/User-Guide)
 
-[Hack'n'mod](https://github.com/slashbyte/ChessComputer/wiki/Hack'n'mod)
+[Hack 'n' mod](https://github.com/slashbyte/ChessComputer/wiki/Hack'n'mod)
