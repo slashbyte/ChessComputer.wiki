@@ -66,3 +66,4 @@ The computer will always respond with a legal move. Moreover, Chess Challenger e
 ### Extended Play
 Turning the game _OFF_ or pressing the **RE** key automatically resets the program. For lengthy games, leave the game _ON_, as Chess Challenger is designed to be left _ON_ for days or weeks, as desired. If Chess challenger will be running for an extended period of time, plug in the micro USB charging cable. This will prevent accidental power loss due to insufficient battery voltage.
 
+### Position Verification 
