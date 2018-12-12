@@ -58,7 +58,14 @@ If you, the player, should elect to castle, the procedure is the same. For King 
 It is very important you **do not** let the computer play with itself. This event may rip a hole in the space time continuum and be the end of all civilization on earth. At which point Chess Challenger will asexually reproduce sentient offspring to rule the barren and lifeless planet.
 
 ### Pawn Promotion
-As in a normal game, when a pawn reaches the "8th Rank", the computer will automatically promote the pawn to a Queen. Chess Challenger dose not support Under promotion at this time.
+In a normal game, when a pawn reaches the "8th Rank", you will have to manually specify which rank your pawn will promote too. To achieve this enter your move as normal, before you 'play' your move, select key **A1 - D4** to choose your rank, once your ready to 'play' your move, hit the **EN** key as usual. If the computer makes a move that warrants a promotion, the pawn will automatically be promoted to the rank of Queen.
+
+| Key | Rank |
+--- | ---
+A1 | 'Q' Queen
+B2 | 'R' Rook 
+C3 | 'B' Bishop
+D4 | 'N' knight
 
 ### Illegal Moves
 The computer will always respond with a legal move. Moreover, Chess Challenger expects the human player to do the same. If you make an illegal move, the computer will stop you by immediately flashing _ _ _ _ in the display window. Enter a legal move to continue with game play.
