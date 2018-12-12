@@ -77,7 +77,8 @@ Chess Challenger has the ability to issue a draw or resign in certain situation,
 
 | Display Message | Explanation |
 --- | ---
-Stalemate | When the only valid move puts the player in check.
-Draw | Generic draw.
+Stalemate | When the only valid move puts a player in check.
+Draw | Draw by repetition.
+Draw | Draw by insufficient material.
 Draw by 50 rule | Draw in compliance with the 'Fifty-Move Rule'.
 Resign | Chess Challenger resigns.
