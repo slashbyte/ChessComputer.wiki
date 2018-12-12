@@ -90,3 +90,4 @@ Chess Challenger possesses a 19mb opening book, [bookfish.bin](http://rebel13.nl
 Chess Challenger has the ability to suggest an optimal move based on the current board state. This can be thought of as a 'Hint'. Pressing the **PB** key will scroll the computers 'Hint' across the display, during this operation pressing any key will allow the user to return to normal game play.
 
 ### Undo
+To err is only human, for that reason Chess Challenger allows the user to undo a move. Pressing the **DM** key displays 'Undo' on the computers display then removes the the last two moves made. This can only be preformed after the computer has made a valid move.
