@@ -82,3 +82,11 @@ Draw | Draw by repetition.
 Draw | Draw by insufficient material.
 Draw by 50 rule | Draw in compliance with the 'Fifty-Move Rule'.
 Resign | Chess Challenger resigns.
+
+### Book Opening
+Chess Challenger possesses a 19mb opening book, [bookfish.bin](http://rebel13.nl/download/books.html). When following a patterned book opening the computer play as normal, computer response times may seem faster. The computer will continue to follow a patterned book response until the player departs from the pattern.
+
+### Problem Mode
+Chess Challenger has the ability to suggest an optimal move based on the current board state. This can be thought of as a 'Hint'. Pressing the **PB** key will scroll the computers 'Hint' across the display, during this operation pressing any key will allow the user to return to normal game play.
+
+### Undo
