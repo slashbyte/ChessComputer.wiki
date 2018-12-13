@@ -7,5 +7,14 @@ If there's a code update but you don't want to re-flash the image, or if somethi
 * Don't run the Challenger from the battery if your making system changes.
 * Flip the read/Write switch to the 'ON' position.
 * Reapply power, and wait for the Pi to boot.
+* stop the chess service with this command `sudo systemctl stop chess.service`
 
-At this point, assuming you followed my 'image' install instructions, your now ready to make changes on the system or make a software update.
+At this point, assuming you followed my 'image' install instructions, your now ready to make changes on the system or make a software update/change.
+
+When your finish with the changes:
+
+* Properly shut down the Pi with `sudo poweroff`
+* Flip the read/write switch to the 'OFF' position.
+
+## Limits
+There arn't any, rewrite everything if ya want, I know it can be done better. Just let me know if you make any cool changes.
