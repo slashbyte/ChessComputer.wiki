@@ -18,3 +18,10 @@ When your finish with the changes:
 
 ## Limits
 There arn't any, rewrite everything if ya want, I know it can be done better. Just let me know if you make any cool changes.
+
+Suggestions:
+* Make a web based UI.
+* Play over lan.
+* Make an all python adaptation.
+* Run a different/custom engine
+* Redesign the hardware
