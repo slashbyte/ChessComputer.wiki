@@ -31,7 +31,7 @@ Stockfish dose support an endgame table-bases. To use an endgame table-base you 
 
 Edit the polyglot.ini file, this should be placed under the _Engine_ section.
 ```
-syzygy:~/chess/syzygy
+SyzygyPath = ~/chess/syzygy
 ``` 
 The above directory should reflect the table-base path.
 
