@@ -25,3 +25,13 @@ Suggestions:
 * Make an all python adaptation.
 * Run a different/custom engine
 * Redesign the hardware
+
+## Endgame Table Base
+Stockfish dose support an endgame table-bases. To use an endgame table-base you need to find one first. I'm using the the syzygy 3-4-5, this can be found with google, if you want to find this table-base faster, google this hash `B2E48ABBC6497F4A066E454AE4FAC73356D83313`. This table-base is **938 MB**, small enough to live on the Pi's sd card.
+
+Edit the polyglot.ini file, this should be placed under the _Engine_ section.
+```
+syzygy:~/chess/syzygy
+``` 
+The above directory should reflect the table-base path.
+
