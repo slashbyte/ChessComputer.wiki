@@ -64,7 +64,7 @@ To keep the project on track I tried to stay within my "comfort zone". Why? Isn'
 
 # Self V.S. Self
 * Hey, the [HT16K33](https://github.com/adafruit/micropython-adafruit-ht16k33) has a python library for the Pi.
-  * To bad you don't know python...
+  * Too bad you don't know python...
 
 * Hey! [PyChess](https://pypi.org/project/PyChess/), This solves all my problems.
   * Slash/Byte!, you don't know python!
@@ -76,4 +76,4 @@ To keep the project on track I tried to stay within my "comfort zone". Why? Isn'
   * *`Slash/Byte puts his book back`*
 
 * Maybe I should sell kits.
-  * Hey Yeah! Maybe you should win the lottery and marry a model, because all of those things are easy too. 
+  * Hey yeah! Maybe you should win the lottery and marry a model, because all of those things are easy too. 
