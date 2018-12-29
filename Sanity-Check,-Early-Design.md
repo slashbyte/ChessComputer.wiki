@@ -16,7 +16,7 @@ Before I go any further, I need to check a few things:
 - Reference designs
 
 ## Running a Chess Engine on the PI Zero
-In short, Yes. The Raspberry Pi runs a custom Debian distribution for ARM, apt-get is your friend. After Booting the PI for the first time I installed GNU-Chess, this ran fine. In fact I almost based the project on GNU-Chess, more on that later. Good, were building momentum "apt-get install stockfish", this worked too! Now were talking! Next, "apt-get install polyglot" YES! This worked! So after "playing" around with software on the PI, I felt confident I made the right decision about the hardware. **The Raspberry Pi zero can run a chess engine**.
+In short, Yes. The Raspberry PI runs a custom Debian distribution for ARM, apt-get is your friend. After Booting the PI for the first time I installed GNU-Chess, this ran fine. In fact I almost based the project on GNU-Chess, more on that later. Good, were building momentum "apt-get install stockfish", this worked too! Now were talking! Next, "apt-get install polyglot" YES! This worked! So after "playing" around with software on the PI, I felt confident I made the right decision about the hardware. **The Raspberry PI zero can run a chess engine**.
 
 ## Battery and Power Management
 More research! apparently there are some things to consider when designing a portable PI. Do I lug around a USB battery brick? How do I prevent the PI from _shiting the bed_ on sudden power loss? Do I need to include a power button? Should I use a LIPO or AA's? should there be an integrated charger?
@@ -32,7 +32,7 @@ How do I program the PI? Answer, on the PI itself. For this I ran into two probl
 2.) Is it easy?
 
 ### Programing Solution
-WiFi! Yeah, that's right. [The Pi Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) has built in Wifi and Bluetooth, no need for extras. This means two things, I can run the PI [headless](https://learn.adafruit.com/raspberry-pi-zero-creation/overview), and I can program it easily, more on that in a second. The Second less appealing option would be to set the PI up like a computer, complete with keyboard and monitor. There's also a third option, program it over serial. I'm sure there are at least two more ways, but I'm getting tired of typing. I went with WiFi.
+WiFi! Yeah, that's right. [The PI Zero W](https://www.raspberrypi.org/products/raspberry-pi-zero-w/) has built in Wifi and Bluetooth, no need for extras. This means two things, I can run the PI [headless](https://learn.adafruit.com/raspberry-pi-zero-creation/overview), and I can program it easily, more on that in a second. The Second less appealing option would be to set the PI up like a computer, complete with keyboard and monitor. There's also a third option, program it over serial. I'm sure there are at least two more ways, but I'm getting tired of typing. I went with WiFi.
 
 ### Workflow
 While testing the PI I learned two things, I love the command line, and I need to find a better IDE. The following is a run through of how I programmed the PI:
@@ -63,7 +63,7 @@ I knew I wanted a board, I knew I needed a case, The hunt was on.... [JLC](https
 To keep the project on track I tried to stay within my "comfort zone". Why? Isn't learning fun? Yes, but not when you need to keep ordering new boards from china because you mucked something up. So in an effort to reduce cost, I played it safe. No ball grid arrays, no brand new IOT thing. I stuck with packages I knew I could successfully solder, development boards I knew I could successfully program. I picked materials I knew would hold up, suppliers that I knew could deliver. All of this made for a pretty painless build, and I'm quite pleased with the results.
 
 # Self V.S. Self
-* Hey, the [HT16K33](https://github.com/adafruit/micropython-adafruit-ht16k33) has a python library for the Pi.
+* Hey, the [HT16K33](https://github.com/adafruit/micropython-adafruit-ht16k33) has a python library for the PI.
   * Too bad you don't know python...
 
 * Hey! [PyChess](https://pypi.org/project/PyChess/), This solves all my problems.
