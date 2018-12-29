@@ -1,4 +1,4 @@
-# Chess Challenger Raspberry Pi Image
+# Chess Challenger Raspberry PI Image
 Raspberry PI image setup instructions for Chess Challenger 2018.
 
 ## Setup
@@ -15,7 +15,7 @@ network={
 After that, copy "wpa_supplicant.conf" to the root directory of the SD card.
 
 ## First Boot
-Upon first boot there are a few things to do, after it unpacks itself (ETA 2min). Check to make sure the pi is on your home network. Once the Pi is on the network, ssh into it.
+Upon first boot there are a few things to do, after it unpacks itself (ETA 2min). Check to make sure the PI is on your home network. Once the PI is on the network, ssh into it.
 ```
 username: pi
 password: raspberry
