@@ -23,5 +23,5 @@ The Raspberry Pi: The cost was low, the schematic was available, great support b
 
 ### Thoughts and Concerns
 * Designing user hardware for the Pi, I can manage this
-* Power management for the pi, at a loss for the moment
+* Power management for the Pi, at a loss for the moment
 * Software?... yeah.. software...
